@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Tanmay Jogdande 👋
 
-<!--
-**Jarvis1771/Jarvis1771** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer based in Navi Mumbai, India — open to backend, full-stack, and frontend roles.
 
-Here are some ideas to get you started:
+Computer Engineering graduate (Datta Meghe College of Engineering) with Java Full Stack training at QSpiders & JSpiders, and frontend development experience building React.js inventory and order-management modules with REST API integration and role-based access.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech I work with
+
+- **Languages:** Java, Python, JavaScript, SQL, HTML, CSS
+- **Frontend:** React.js
+- **Backend:** Spring, Spring Boot, Node.js, Flask, REST APIs
+- **Databases:** MySQL, Oracle SQL, Supabase
+- **Tools & AI/ML:** Git, GitHub, PyTorch, OpenCV
+
+## 🚀 Projects
+
+### [AI-Powered Brain MRI Diagnosis System](https://github.com/Jarvis1771/AI_MRI_DiAGNOSIS)
+An AI system for brain MRI diagnosis built with EfficientNet-B0 and Grad-CAM for explainable predictions. Published and presented at the International Conference on Computing and IT Advancements (DMCE-GTC 2026).
+
+### Easy Tax Calculation Website
+A web application designed to simplify tax calculation, with Java/MySQL data design.
+
+### Blood Donor Management System
+A system designed to manage blood donor records, with Java/JDBC data design.
+
+## 💼 Experience
+
+- **Frontend Developer Intern — Zedpea Technologies, Mumbai** (Jun 2026 – Oct 2026)  
+  Built React.js inventory and order-management modules, integrated REST APIs, implemented role-based access, working with Node.js and Supabase.
+
+## 📫 Connect
+
+- LinkedIn: https://www.linkedin.com/in/tanmay-jogdande
+- GitHub: https://github.com/Jarvis1771
